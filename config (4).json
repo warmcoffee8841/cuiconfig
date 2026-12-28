@@ -26,29 +26,29 @@
       "url": "https://huggingface.co/lodestones/Kromoss/resolve/main/kromoss_simple_workflow.json"
     },
     {
-      "url": "https://github.com/nkxx188/ComfyUI-MiniMaxH3-Easy/blob/main/workflow/1.MiniMax_H3_Easy.json"
+      "url": "https://github.com/nkxx188/ComfyUI-MiniMaxH3-Easy/resolve/main/workflow/1.MiniMax_H3_Easy.json"
     },
     {
-      "url": "https://github.com/nkxx188/ComfyUI-MiniMaxH3-Easy/blob/main/workflow/3.MiniMax_H3_Easy_Context_Segments.json"
+      "url": "https://github.com/nkxx188/ComfyUI-MiniMaxH3-Easy/resolve/main/workflow/3.MiniMax_H3_Easy_Context_Segments.json"
     },
     {
-      "url": "https://github.com/nkxx188/ComfyUI-MiniMaxH3-Easy/blob/main/workflow/6.MiniMax_H3_Easy_Image.json"
+      "url": "https://github.com/nkxx188/ComfyUI-MiniMaxH3-Easy/resolve/main/workflow/6.MiniMax_H3_Easy_Image.json"
     }
   ],
   "models": [
     {
       "url": "https://huggingface.co/SulphurAI/Sulphur-3/resolve/main/s3.safetensors",
-      "filename": "s3.safetensors",
+      "filename": "Sulphur3.safetensors",
       "category": "diffusion_models"
     },
     {
       "url": "https://huggingface.co/lodestones/Kromoss/resolve/main/diffusion_models/kromoss_bf16.safetensors",
-      "filename": "kromoss_bf16.safetensors",
+      "filename": "Kromoss_bf16.safetensors",
       "category": "diffusion_models"
     },
     {
       "url": "https://huggingface.co/OliviaRossi/Minimax-H3-Sulphur3-10Erosmax-SingularityV2-TriPrism-TurboFusion/resolve/main/Sulphur3_10ErosMax_SingularityV2_TriPRISM_TurboFusion_realism_bf16.safetensors",
-      "filename": "Sulphur3_10ErosMax_SingularityV2_TriPRISM_TurboFusion_realism_bf16.safetensors",
+      "filename": "Sulphur3_10Eros_realmix_bf16.safetensors",
       "category": "diffusion_models"
     },
     {
@@ -58,27 +58,27 @@
     },
     {
       "url": "https://huggingface.co/Comfy-Org/MiniMax-H3-Image/resolve/main/diffusion_models/minimax_h3_image_pruned_bf16.safetensors",
-      "filename": "minimax_h3_image_pruned_bf16.safetensors",
+      "filename": "MH3I_bf16.safetensors",
       "category": "diffusion_models"
     },
     {
       "url": "https://huggingface.co/lodestones/Kromoss/resolve/main/vae/flux2-vae_small.safetensors",
-      "filename": "flux2-vae_small.safetensors",
+      "filename": "Kromoss_VAE_flux2small.safetensors",
       "category": "vae"
     },
     {
       "url": "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches/resolve/main/motion_booster_v2_mlp_e995_r8.safetensors",
-      "filename": "motion_booster_v2_mlp_e995_r8.safetensors",
+      "filename": "H3_motion_boost.safetensors",
       "category": "loras"
     },
     {
       "url": "https://huggingface.co/TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches/resolve/main/VBVR_e995_r48.safetensors",
-      "filename": "VBVR_e995_r48.safetensors",
+      "filename": "H3_VBVR.safetensors",
       "category": "loras"
     },
     {
       "url": "https://huggingface.co/akatz-ai/MiniMax-H3-Character-Swap-LoRA/resolve/main/h3_character_swap_v1.5.safetensors",
-      "filename": "h3_character_swap_v1.5.safetensors",
+      "filename": "H3_char_swap.safetensors",
       "category": "loras"
     },
     {
@@ -88,12 +88,12 @@
     },
     {
       "url": "https://civitai.com/api/download/models/3329985?fileId=3216061",
-      "filename": "MMH3-VideoAgeSlider-V1.safetensors",
+      "filename": "H3VideoGrain.safetensors",
       "category": "loras"
     },
     {
       "url": "https://civitai.com/api/download/models/3518784?fileId=3436489",
-      "filename": "H3i-RealismSlider-v1.safetensors",
+      "filename": "H3Realism.safetensors",
       "category": "loras"
     },
     {
@@ -103,42 +103,52 @@
     },
     {
       "url": "https://huggingface.co/Comfy-Org/MiniMax-H3-Image/resolve/main/vae/minimax_h3_image_vae_fp16.safetensors",
-      "filename": "minimax_h3_image_vae_fp16.safetensors",
+      "filename": "H3I_VAE.safetensors",
       "category": "vae"
     },
     {
       "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/vae/minimax_h3_audio_vae_fp32.safetensors",
-      "filename": "minimax_h3_audio_vae_fp32.safetensors",
+      "filename": "H3_audio_VAE.safetensors",
       "category": "vae"
     },
     {
       "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/vae/minimax_h3_video_vae_fp16.safetensors",
-      "filename": "minimax_h3_video_vae_fp16.safetensors",
+      "filename": "H3_video_VAE.safetensors",
       "category": "vae"
     },
     {
       "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/text_encoders/qwen3vl_32b_minimax_h3_bf16.safetensors",
-      "filename": "qwen3vl_32b_minimax_h3_bf16.safetensors",
+      "filename": "H3_text_encoder_bf16.safetensors",
       "category": "text_encoders"
     },
     {
       "url": "https://huggingface.co/Comfy-Org/MOSS-Image/resolve/main/text_encoders/qwen3.5_9b_bf16.safetensors",
-      "filename": "qwen3.5_9b_bf16.safetensors",
+      "filename": "MOSS_text_encoder_bf16.safetensors",
       "category": "text_encoders"
     },
     {
       "url": "https://huggingface.co/Comfy-Org/Krea-2/resolve/main/text_encoders/qwen3vl_4b_bf16.safetensors",
-      "filename": "qwen3vl_4b_bf16.safetensors",
+      "filename": "Krea_text_encoder_bf16.safetensors",
       "category": "text_encoders"
     },
     {
-      "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/loras/minimax_h3_fl2v_turbo_8step_v1.0_comfyui_bf16.safetensors",
-      "filename": "minimax_h3_fl2v_turbo_8step_v1.0_comfyui_bf16.safetensors",
+      "url": "https://huggingface.co/lodestones/Kromoss/resolve/main/8-steps-dmd-lora.safetensors",
+      "filename": "Kromoss_8_step_DMD.safetensors",
+      "category": "loras"
+    },
+    {
+      "url": "https://civitai.red/models/1662740/lenovo-ultrareal?modelVersionId=3410543",
+      "filename": "MOSS_lenovo.safetensors",
+      "category": "loras"
+    },
+    {
+      "url": "https://civitai.red/models/2829537/penis-and-testicles-helper?modelVersionId=3192683",
+      "filename": "Krea_penis_helper.safetensors",
       "category": "loras"
     },
     {
       "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
-      "filename": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+      "filename": "H3_nvfp4_text_encoder.safetensors",
       "category": "text_encoders"
     }
   ]
