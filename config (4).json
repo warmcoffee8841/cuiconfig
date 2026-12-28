@@ -82,21 +82,6 @@
       "category": "loras"
     },
     {
-      "url": "https://huggingface.co/lightx2v/Minimax-h3-Turbo/resolve/main/minimax_h3_ref2v_turbo_8step_v1.1_768p_comfyui_bf16.safetensors",
-      "filename": "minimax_h3_ref2v_turbo_8step_v1.1_768p_comfyui_bf16.safetensors",
-      "category": "loras"
-    },
-    {
-      "url": "https://civitai.com/api/download/models/3329985?fileId=3216061",
-      "filename": "H3VideoGrain.safetensors",
-      "category": "loras"
-    },
-    {
-      "url": "https://civitai.com/api/download/models/3518784?fileId=3436489",
-      "filename": "H3Realism.safetensors",
-      "category": "loras"
-    },
-    {
       "url": "https://huggingface.co/Comfy-Org/Krea-2/resolve/main/vae/qwen_image_vae.safetensors",
       "filename": "qwen_image_vae.safetensors",
       "category": "vae"
@@ -134,16 +119,6 @@
     {
       "url": "https://huggingface.co/lodestones/Kromoss/resolve/main/8-steps-dmd-lora.safetensors",
       "filename": "Kromoss_8_step_DMD.safetensors",
-      "category": "loras"
-    },
-    {
-      "url": "https://civitai.red/models/1662740/lenovo-ultrareal?modelVersionId=3410543",
-      "filename": "MOSS_lenovo.safetensors",
-      "category": "loras"
-    },
-    {
-      "url": "https://civitai.red/models/2829537/penis-and-testicles-helper?modelVersionId=3192683",
-      "filename": "Krea_penis_helper.safetensors",
       "category": "loras"
     },
     {
