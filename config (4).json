@@ -47,6 +47,16 @@
       "category": "diffusion_models"
     },
     {
+      "url": "https://huggingface.co/Comfy-Org/Flux-2-Klein-9B/resolve/main/split_files/text_encoders/qwen_3_8b.safetensors",
+      "filename": "FluxKlein_text_encoder.safetensors",
+      "category": "text_encoders"
+    },
+    {
+      "url": "https://huggingface.co/Comfy-Org/Flux-2-Klein-9B/resolve/main/split_files/vae/flux2-vae.safetensors",
+      "filename": "FluxKlein_vae.safetensors",
+      "category": "vae"
+    },
+    {
       "url": "https://huggingface.co/OliviaRossi/Minimax-H3-Sulphur3-10Erosmax-SingularityV2-TriPrism-TurboFusion/resolve/main/Sulphur3_10ErosMax_SingularityV2_TriPRISM_TurboFusion_realism_bf16.safetensors",
       "filename": "Sulphur3_10Eros_realmix_bf16.safetensors",
       "category": "diffusion_models"
